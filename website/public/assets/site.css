@@ -372,6 +372,7 @@ h1 { font-size: clamp(46px, 6.4vw, 82px); line-height: .98; letter-spacing: -.01
 .foot { padding-block: 26px calc(26px + env(safe-area-inset-bottom, 0px)); font: 400 13px/1.4 var(--mono); color: var(--band-dim); }
 .foot-inner { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: baseline; }
 .foot-inner > span:last-child { margin-left: auto; }
+.foot-badge { display: flex; justify-content: center; margin-top: 32px; }
 
 /* ---- 404 ---- */
 .lost { min-height: 70vh; display: grid; place-items: center; text-align: center; padding-block: 80px; }

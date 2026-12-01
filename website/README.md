@@ -1,8 +1,8 @@
 # secondpressing.com
 
-A static, single-page site: plain HTML and CSS, no JavaScript, no cookies,
-no third-party requests (fonts are self-hosted). Everything that goes on the
-server is in `public/`.
+A static, single-page site: plain HTML and CSS, no JavaScript, no cookies.
+The one third-party request is the MacPip badge image in the home page footer
+(fonts are self-hosted). Everything that goes on the server is in `public/`.
 
 | Path | What |
 |---|---|
