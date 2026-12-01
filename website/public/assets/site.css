@@ -370,7 +370,7 @@ h1 { font-size: clamp(46px, 6.4vw, 82px); line-height: .98; letter-spacing: -.01
 
 /* Footer */
 .foot { padding-block: 26px calc(26px + env(safe-area-inset-bottom, 0px)); font: 400 13px/1.4 var(--mono); color: var(--band-dim); }
-.foot-inner { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: baseline; }
+.foot-inner { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; }
 .foot-inner > span:last-child { margin-left: auto; }
 
 /* ---- 404 ---- */
