@@ -5,7 +5,7 @@ Run from anywhere (needs Google Chrome for rasterising):
 
 Writes:
   brand/out/                      master files (SVG, 2400 px PNG, 1024 px app icon, AppIcon.icns)
-  website/public/assets/          header icon, favicon, apple-touch-icon
+  brand/out/web/                  header icon, favicon, apple-touch-icon (for the website)
   runtime/crates/pressing-plugin/assets/brand/   band icon as raw RGBA (faceplate header)
   runtime/crates/pressing-app/assets/            window icon as raw RGBA
   runtime/crates/pressing-app/macos/AppIcon.icns
@@ -20,7 +20,7 @@ from PIL import Image  # noqa: E402
 
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 OUT = HERE / "out"
-WEB = ROOT / "website" / "public" / "assets"
+WEB = OUT / "web"
 PLUG = ROOT / "runtime" / "crates" / "pressing-plugin" / "assets" / "brand"
 APP = ROOT / "runtime" / "crates" / "pressing-app"
 V2 = dict(target=(1, 9, 12), yaw=32, pitch=20, dist=130)
@@ -130,6 +130,7 @@ def main():
     shutil.copy(ico, OUT / "2ndPressing.ico")
 
     # 3. Website (icons only; the large logo is not used on the site).
+    WEB.mkdir(parents=True, exist_ok=True)
     (WEB / "header-icon.svg").write_text(plain)
     (WEB / "favicon.svg").write_text(app_icon(icon))
     bleed.resize((180, 180), Image.LANCZOS).convert("RGB").save(WEB / "apple-touch-icon.png")

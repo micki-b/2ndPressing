@@ -66,7 +66,6 @@ never will be (`data/` is git-ignored); the test fixtures use a public-domain
   - `scripts/verify_crd.py` — checks `.crd` records against exported tracks.
 - `runtime/` — Rust real-time engine, CLAP/VST3/AU plugins, desktop app, CLI and
   release scripts (see `runtime/README.md`).
-- `website/` — secondpressing.com (static pages, PHP registration, deploy script).
 - `brand/` — the logo model and exports.
 
 ## Tools quick start

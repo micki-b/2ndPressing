@@ -6,6 +6,9 @@ data/
 *.aif
 out/
 
+# Website: kept elsewhere, never in this repo
+website/
+
 # Python
 .venv/
 __pycache__/

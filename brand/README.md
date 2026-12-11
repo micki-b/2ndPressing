@@ -26,9 +26,8 @@ installed font.
 
 ```sh
 uvx --with fonttools --with pillow python brand/export.py   # needs Google Chrome
-website/tools/render_images.sh                                # share image (run from website/)
 ```
 
 Then rebuild the plugin (`cargo xtask bundle pressing-plugin --release`) and
-the app (`crates/pressing-app/macos/bundle.sh`) in `runtime/`, and re-upload
-the website.
+the app (`crates/pressing-app/macos/bundle.sh`) in `runtime/`. The website
+icons are written to `brand/out/web/`.
